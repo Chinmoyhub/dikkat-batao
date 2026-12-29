@@ -50,6 +50,11 @@ the next update will show again.
 - **Status** — every problem shows its status:
   **Pending → Seen → In Progress → Solved**. Solved problems move to
   the Solved tab.
+- **Official reply** — a verified government office account can reply
+  on the same post with an **OFFICIAL** badge and office name, mark
+  it **Seen**, **In Progress** or **Solved**, and add a solved photo
+  (shown as Before / After). Officials sign in from
+  Profile → Settings → Official sign in; public users stay anonymous.
 - **Share** — send a problem to WhatsApp so people in your area see
   it and support it.
 - **Report** — fake or wrong posts can be reported and deleted.
@@ -78,4 +83,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.7**
+Current version: **1.8**
