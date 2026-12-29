@@ -1,9 +1,10 @@
 # Dikkat Batao
 
-Dikkat Batao is a social-media-style public feed where people in India
-post their local problems **anonymously**, so everyone can see them —
-a broken road, no water, power cuts, garbage, bus problems, hospital,
-school, drainage, street lights and more. Your name is never shown.
+Dikkat Batao is a familiar social-media style public feed where people
+in India post their local problems **anonymously**, so everyone can
+see them — a broken road, no water, power cuts, garbage, bus problems,
+hospital, school, drainage, street lights and more. Your name is
+never shown.
 
 **Tell your problem. Let everyone see it.**
 
@@ -15,22 +16,28 @@ school, drainage, street lights and more. Your name is never shown.
 Download the APK, open it, and allow installing when Android asks.
 After installing once, the app checks for a new version and shows an
 update popup when one is available, so updates reach everyone at the
-same time. You can also check any time in the About section with the
+same time. You can also check any time in your Profile with the
 "Check for updates" button. Tapping "Later" hides that one update;
 the next update will show again.
 
 ## How it works
 
-- **Post anonymously** — title, category, area/town, district, state,
-  1–2 lines about the problem, and one photo or one short video
-  (max 30 seconds). No sign-in screen and no name; posting is direct
-  and public.
-- **Feed** — big photo/video cards in **Latest**, **Biggest Problems**
-  and **Solved** tabs, with search by area and a category filter.
-- **Support** — if you have the same problem, tap
-  "I have this problem too". The problems with the most support rise
-  to the top in **Biggest Problems**.
+- **Home feed** — big photo and video posts. Tap a category circle at
+  the top (Roads, Water, Electricity…) to filter, and switch between
+  **Latest**, **Biggest Problems** and **Solved**.
+- **Post anonymously** — one photo or one short video (max 30
+  seconds), title, category, area/town, district, state and 1–2 lines.
+  No sign-in screen and no name; posting is direct and public.
+- **Support** — double-tap a post, or tap the heart, if you have the
+  same problem. Problems with the most support rise to the top in
+  **Biggest Problems**.
+- **Explore** — search by area and browse every problem in a photo
+  grid.
+- **Videos** — full-screen vertical videos of local problems, one
+  after another.
 - **Comment** — comment anonymously on any problem.
+- **Profile** — your anonymous post, support and comment counts, and
+  your own posts. No name, no profile photo.
 - **Status** — every problem shows its status:
   **Pending → Seen → In Progress → Solved**. Solved problems move to
   the Solved tab.
@@ -51,4 +58,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.1**
+Current version: **1.2**
