@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk",
-  "notes": "Dikkat Batao 1.0: Post your local problem with a photo, support problems near you, and track them from Pending to Solved.",
-  "version": "1.0",
-  "versionCode": 1
+  "notes": "Dikkat Batao 1.1: Social-media style anonymous feed with big photo and short video posts, anonymous comments, support and share.",
+  "version": "1.1",
+  "versionCode": 2
 }

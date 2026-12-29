@@ -1,9 +1,9 @@
 # Dikkat Batao
 
-Dikkat Batao is a simple app where people in India post their local
-problems publicly, so everyone can see them — a broken road, no water,
-power cuts, garbage, bus problems, hospital, school, drainage,
-street lights and more.
+Dikkat Batao is a social-media-style public feed where people in India
+post their local problems **anonymously**, so everyone can see them —
+a broken road, no water, power cuts, garbage, bus problems, hospital,
+school, drainage, street lights and more. Your name is never shown.
 
 **Tell your problem. Let everyone see it.**
 
@@ -21,14 +21,16 @@ the next update will show again.
 
 ## How it works
 
-- **Post a problem** — title, category, area/town, district, state,
-  1–2 lines about the problem, and an optional photo. No sign-in
-  screen; posting is direct and public.
+- **Post anonymously** — title, category, area/town, district, state,
+  1–2 lines about the problem, and one photo or one short video
+  (max 30 seconds). No sign-in screen and no name; posting is direct
+  and public.
+- **Feed** — big photo/video cards in **Latest**, **Biggest Problems**
+  and **Solved** tabs, with search by area and a category filter.
 - **Support** — if you have the same problem, tap
   "I have this problem too". The problems with the most support rise
   to the top in **Biggest Problems**.
-- **Feed** — **Latest**, **Biggest Problems** and **Solved** tabs,
-  with search by area and a category filter.
+- **Comment** — comment anonymously on any problem.
 - **Status** — every problem shows its status:
   **Pending → Seen → In Progress → Solved**. Solved problems move to
   the Solved tab.
@@ -38,14 +40,15 @@ the next update will show again.
 
 ## Please know
 
-- Posts are public. Anyone can see your problem, area and photo.
+- Posts and comments are anonymous. Your name is never shown.
+- Posts are public. Anyone can see your problem, area, photo or video.
 - Posting here does not reach the government. This app only brings
   your problem before the public.
 - There is no promise that a problem will be solved.
 - Your phone number and home address are never asked and never
-  shown. Do not write them in your post.
+  shown. Do not write them in your post or comment.
 - In an emergency, call **112**.
 
 ## Version
 
-Current version: **1.0**
+Current version: **1.1**
