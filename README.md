@@ -1,10 +1,10 @@
 # Dikkat Batao
 
-Dikkat Batao is a familiar social-media style public feed where people
-in India post their local problems **anonymously**, so everyone can
-see them — a broken road, no water, power cuts, garbage, bus problems,
-hospital, school, drainage, street lights and more. Your name is
-never shown.
+Dikkat Batao is a black-and-white social-media style public feed where people
+in India post their local problems, so everyone can see them — a
+broken road, no water, power cuts, garbage, bus problems, hospital,
+school, drainage, street lights and more. You post as **Anonymous**
+by default, or with an optional guest name and photo if you add them.
 
 **Tell your problem. Let everyone see it.**
 
@@ -25,37 +25,57 @@ the next update will show again.
 - **Home feed** — big photo and video posts. Tap a category circle at
   the top (Roads, Water, Electricity…) to filter, and switch between
   **Latest**, **Biggest Problems** and **Solved**.
-- **Post anonymously** — one photo or one short video (max 30
-  seconds), title, category, area/town, district, state and 1–2 lines.
-  No sign-in screen and no name; posting is direct and public.
-- **Support** — double-tap a post, or tap the heart, if you have the
-  same problem. Problems with the most support rise to the top in
-  **Biggest Problems**.
-- **Explore** — search by area and browse every problem in a photo
-  grid.
+- **Post** — one photo or one short video (max 30 seconds), title,
+  category, area/town, district, state and 1–2 lines. No sign-in
+  screen; posting is direct and public, as Anonymous by default.
+- **Support / Oppose** — double-tap a post, or tap the heart, to
+  support it if you have the same problem; tap the thumbs-down to
+  oppose. One person chooses only one, and both counts are shown.
+  Problems with the most support rise to the top in
+  **Biggest Problems** (oppose does not push a post up).
+- **Views** — every post shows how many people opened it (eye icon).
+  One view per person, counted when the post or its video is opened.
+- **#Tags** — add tags like #road #water in your post. Tap a tag to
+  see every post with that tag, or search #tag in Explore.
+- **Explore** — search by area or #tag and browse every problem in a
+  photo grid.
 - **Videos** — full-screen vertical videos of local problems, one
   after another.
-- **Comment** — comment anonymously on any problem.
-- **Profile** — your anonymous post, support and comment counts, and
-  your own posts. No name, no profile photo.
+- **Comment** — comment on any problem, as Anonymous or with your
+  guest name/photo.
+- **Profile** — your post and supported counts, your own posts, and
+  **Edit guest profile**: add an optional guest name and profile
+  photo, or stay Anonymous. Guest name and photo are public — do not
+  use your real name, phone number or address.
 - **Status** — every problem shows its status:
   **Pending → Seen → In Progress → Solved**. Solved problems move to
   the Solved tab.
 - **Share** — send a problem to WhatsApp so people in your area see
   it and support it.
 - **Report** — fake or wrong posts can be reported and deleted.
+- **Block** — block a user from their post menu, and their posts and
+  comments stop showing on your phone. Unblock any time in
+  Profile → Settings → Blocked users.
+- **Settings** — Terms and Conditions, Privacy Policy, Blocked users
+  and Delete my data, all inside the app. Before your first post or
+  comment, the app asks you to accept the Terms and Privacy Policy.
 
 ## Please know
 
-- Posts and comments are anonymous. Your name is never shown.
+- Posts and comments are Anonymous by default. An optional guest
+  name/photo you add is public; old posts keep the guest name/photo
+  shown when they were posted, until you delete them.
 - Posts are public. Anyone can see your problem, area, photo or video.
 - Posting here does not reach the government. This app only brings
   your problem before the public.
 - There is no promise that a problem will be solved.
 - Your phone number and home address are never asked and never
   shown. Do not write them in your post or comment.
+- The app does not collect your real name, phone number, email
+  address, or exact location. See the Privacy Policy in Settings.
+- You can delete your own post or comment inside the app.
 - In an emergency, call **112**.
 
 ## Version
 
-Current version: **1.2**
+Current version: **1.3**
