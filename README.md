@@ -22,7 +22,7 @@ the next update will show again.
 
 ## How it works
 
-- **Home feed** — big photo and video posts. Tap a category circle at
+- **Home feed** — big photo and video posts. Tap a category tile at
   the top (Roads, Water, Electricity…) to filter, and switch between
   **Latest**, **Biggest Problems** and **Solved**.
 - **Post** — choose Photo, Video or Text only — one photo, one short video (max 30 seconds), or no media at all — title,
@@ -92,4 +92,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.11** — tap a guest name/photo to open their public profile; smooth polished animations, admin safety blur/hide, Photo/Video/Text only posting.
+Current version: **1.12** — unique Dikkat Batao stamp-square buttons and category tiles (own black-and-white identity), public profiles, smooth polished animations, admin safety blur/hide, Photo/Video/Text only posting.

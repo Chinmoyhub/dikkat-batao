@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk",
-  "notes": "Dikkat Batao 1.11: Tap any guest name or photo on a post, comment or video to open that user's public profile \u2014 post count, supports received and their public posts. Official office names open an official profile too. Extra polish and smooth animations everywhere, Photo/Video/Text only posting, official solved replies, support/oppose, comments and #tags included.",
-  "version": "1.11",
-  "versionCode": 12
+  "notes": "Dikkat Batao 1.12: Unique Dikkat Batao button identity \u2014 stamp-square buttons with the ! mark, square action chips and category tiles in black and white. Public profiles, official solved replies, support/oppose, comments, #tags and Photo/Video/Text only posting included.",
+  "version": "1.12",
+  "versionCode": 13
 }
