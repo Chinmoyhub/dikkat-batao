@@ -47,6 +47,11 @@ the next update will show again.
   **Edit guest profile**: add an optional guest name and profile
   photo, or stay Anonymous. Guest name and photo are public — do not
   use your real name, phone number or address.
+- **Public profile** — tap any guest name or photo on a post, comment
+  or video to open that user's public profile: guest photo/name (or
+  Anonymous), post count, supports received, and their public posts.
+  Tapping an official office name opens its official profile with
+  replies, solved count, and posts replied to.
 - **Status** — every problem shows its status:
   **Pending → Seen → In Progress → Solved**. Solved problems move to
   the Solved tab.
@@ -87,4 +92,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.10** — smooth polished animations, admin safety blur/hide, Photo/Video/Text only posting.
+Current version: **1.11** — tap a guest name/photo to open their public profile; smooth polished animations, admin safety blur/hide, Photo/Video/Text only posting.
