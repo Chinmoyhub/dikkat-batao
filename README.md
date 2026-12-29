@@ -25,7 +25,7 @@ the next update will show again.
 - **Home feed** — big photo and video posts. Tap a category circle at
   the top (Roads, Water, Electricity…) to filter, and switch between
   **Latest**, **Biggest Problems** and **Solved**.
-- **Post** — one photo or one short video (max 30 seconds), title,
+- **Post** — choose Photo, Video or Text only — one photo, one short video (max 30 seconds), or no media at all — title,
   category, area/town, district, state and 1–2 lines. No sign-in
   screen; posting is direct and public, as Anonymous by default.
 - **Support / Oppose** — double-tap a post, or tap the heart, to
@@ -58,6 +58,11 @@ the next update will show again.
 - **Share** — send a problem to WhatsApp so people in your area see
   it and support it.
 - **Report** — fake or wrong posts can be reported and deleted.
+- **Admin safety** — for sensitive cases, the admin can blur/hide a
+  post's photo/video ("Sensitive media hidden by admin", text stays
+  public) or hide a whole post from the public feed. The poster
+  still sees their hidden post in My Posts. The admin never edits
+  your post text or media.
 - **Block** — block a user from their post menu, and their posts and
   comments stop showing on your phone. Unblock any time in
   Profile → Settings → Blocked users.
@@ -82,4 +87,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.9**
+Current version: **1.10** — smooth polished animations, admin safety blur/hide, Photo/Video/Text only posting.

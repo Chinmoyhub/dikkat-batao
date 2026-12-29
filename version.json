@@ -1,1 +1,6 @@
-{"apkUrl":"https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk","notes":"Dikkat Batao 1.9: Clearer wording \u2014 posts are public, a verified official account may see and reply, but posting does not guarantee government action or a solution. Official solved replies, support/oppose, comments, #tags and view counts included.","version":"1.9","versionCode":10}
+{
+  "apkUrl": "https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk",
+  "notes": "Dikkat Batao 1.10: Admin safety \u2014 sensitive photo/video can be blurred/hidden by admin and a post can be hidden from public for safety. Admin never edits your text or media. Post with Photo, Video or Text only. Smooth polished animations. Official solved replies, support/oppose, comments, #tags and view counts included.",
+  "version": "1.10",
+  "versionCode": 11
+}
