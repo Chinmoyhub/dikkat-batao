@@ -78,4 +78,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.4**
+Current version: **1.5**
