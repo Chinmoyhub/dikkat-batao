@@ -62,7 +62,7 @@ the next update will show again.
   comments stop showing on your phone. Unblock any time in
   Profile → Settings → Blocked users.
 - **Settings** — Terms and Conditions, Privacy Policy, Blocked users
-  and Delete my data, all inside the app. Before your first post or
+  and How to delete my data, all inside the app. Before your first post or
   comment, the app asks you to accept the Terms and Privacy Policy.
 
 ## Please know
@@ -71,9 +71,8 @@ the next update will show again.
   name/photo you add is public; old posts keep the guest name/photo
   shown when they were posted, until you delete them.
 - Posts are public. Anyone can see your problem, area, photo or video.
-- Posting here does not reach the government. This app only brings
-  your problem before the public.
-- There is no promise that a problem will be solved.
+- A verified official account may see and reply to your post, but
+  posting does not guarantee government action or a solution.
 - Your phone number and home address are never asked and never
   shown. Do not write them in your post or comment.
 - The app does not collect your real name, phone number, email
@@ -83,4 +82,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.8**
+Current version: **1.9**
