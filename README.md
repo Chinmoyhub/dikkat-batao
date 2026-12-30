@@ -27,7 +27,9 @@ the next update will show again.
   **Latest**, **Biggest Problems** and **Solved**.
 - **Post** — choose Photo, Video or Text only — one photo, one short video (max 30 seconds), or no media at all — title,
   category, area/town, district, state and 1–2 lines. No sign-in
-  screen; posting is direct and public, as Anonymous by default.
+  screen; you post as Anonymous by default. The admin checks every
+  new post first — it becomes public only after admin approval,
+  and a post can be rejected.
 - **Support / Oppose** — double-tap a post, or tap the heart, to
   support it if you have the same problem; tap the thumbs-down to
   oppose. One person chooses only one, and both counts are shown.
@@ -80,9 +82,11 @@ the next update will show again.
 - Posts and comments are Anonymous by default. An optional guest
   name/photo you add is public; old posts keep the guest name/photo
   shown when they were posted, until you delete them.
-- Posts are public. Anyone can see your problem, area, photo or video.
+- Every new post is reviewed by the admin first. After approval
+  it is public and anyone can see your problem, area, photo or video.
+  A rejected post is not made public.
 - A verified official account may see and reply to your post, but
-  posting does not guarantee government action or a solution.
+  posting does not guarantee approval, government action or a solution.
 - Your phone number and home address are never asked and never
   shown. Do not write them in your post or comment.
 - The app does not collect your real name, phone number, email
@@ -92,4 +96,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.12** — unique Dikkat Batao stamp-square buttons and category tiles (own black-and-white identity), public profiles, smooth polished animations, admin safety blur/hide, Photo/Video/Text only posting.
+Current version: **1.13** — admin approval for every new post (waiting posts stay private until approved), unique Dikkat Batao stamp-square buttons and category tiles (own black-and-white identity), public profiles, smooth polished animations, admin safety blur/hide, Photo/Video/Text only posting.

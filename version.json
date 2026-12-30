@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk",
-  "notes": "Dikkat Batao 1.12: Unique Dikkat Batao button identity \u2014 stamp-square buttons with the ! mark, square action chips and category tiles in black and white. Public profiles, official solved replies, support/oppose, comments, #tags and Photo/Video/Text only posting included.",
-  "version": "1.12",
-  "versionCode": 13
+  "notes": "Dikkat Batao 1.13: Admin approval for every new post \u2014 your post becomes public only after admin approval. Unique stamp-square buttons, public profiles, official solved replies, support/oppose, comments, #tags and Photo/Video/Text only posting included.",
+  "version": "1.13",
+  "versionCode": 14
 }
