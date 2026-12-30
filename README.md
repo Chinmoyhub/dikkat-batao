@@ -111,4 +111,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.14** — Sensitive/Non-sensitive label on posting, save posts + Activity, edit your own post (re-approval), comment likes, share to any app, screenshots blocked, pull to refresh, admin title/description fix with "Edited by admin" label, official sign-in removed (old official replies still show), admin approval for every new post (waiting posts stay private until approved), unique Dikkat Batao stamp-square buttons and category tiles (own black-and-white identity), public profiles, admin safety blur/hide, Photo/Video/Text only posting.
+Current version: **1.15** — profile shows only guest name, photo and About (no area), Post/Support/Oppose counts side by side, corner back button stepping back to Home, white-box cross on the profile photo viewer, Sensitive/Non-sensitive label, save posts + Activity, edit your own post (re-approval), comment likes, share to any app, screenshots blocked, pull to refresh, admin approval for every new post, unique stamp-square buttons, public profiles, Photo/Video/Text only posting.
