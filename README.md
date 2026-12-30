@@ -26,10 +26,13 @@ the next update will show again.
   the top (Roads, Water, Electricity…) to filter, and switch between
   **Latest**, **Biggest Problems** and **Solved**.
 - **Post** — choose Photo, Video or Text only — one photo, one short video (max 30 seconds), or no media at all — title,
-  category, area/town, district, state and 1–2 lines. No sign-in
+  category, area/town, district, state and 1–2 lines, and mark it
+  **Sensitive** or **Non-sensitive**. No sign-in
   screen; you post as Anonymous by default. The admin checks every
   new post first — it becomes public only after admin approval,
-  and a post can be rejected.
+  and a post can be rejected. You can edit your own post later;
+  an edited post goes for admin approval again before it is
+  public with the new text.
 - **Support / Oppose** — double-tap a post, or tap the heart, to
   support it if you have the same problem; tap the thumbs-down to
   oppose. One person chooses only one, and both counts are shown.
@@ -52,24 +55,36 @@ the next update will show again.
 - **Public profile** — tap any guest name or photo on a post, comment
   or video to open that user's public profile: guest photo/name (or
   Anonymous), post count, supports received, and their public posts.
-  Tapping an official office name opens its official profile with
-  replies, solved count, and posts replied to.
+  Old official replies from earlier versions still show with the
+  OFFICIAL badge.
 - **Status** — every problem shows its status:
   **Pending → Seen → In Progress → Solved**. Solved problems move to
   the Solved tab.
-- **Official reply** — a verified government office account can reply
-  on the same post with an **OFFICIAL** badge and office name, mark
-  it **Seen**, **In Progress** or **Solved**, and add a solved photo
-  (shown as Before / After). Officials sign in from
-  Profile → Settings → Official sign in; public users stay anonymous.
-- **Share** — send a problem to WhatsApp so people in your area see
-  it and support it.
+- **Official replies (old posts)** — official replies made in
+  earlier versions still show on their posts with the **OFFICIAL**
+  badge and office name. There is no official sign-in in the app
+  now; everyone posts as Anonymous or with a guest name/photo.
+- **Save / Activity** — save a problem to find it again later, and
+  see your saved posts and your activity in one place. Only you
+  can see what you saved.
+- **Comment likes** — like a comment you agree with; the like
+  count shows on the comment.
+- **Pull to refresh** — pull down on the feed to load the newest
+  problems.
+- **Share** — share a problem with any app on your phone —
+  WhatsApp, Instagram, X, Facebook, Bluetooth and more — so
+  people in your area see it and support it.
+- **Screenshot safety** — screenshots and screen recording are
+  blocked inside the app, and the app preview is hidden in
+  Recents, so sensitive posts are harder to copy.
 - **Report** — fake or wrong posts can be reported and deleted.
 - **Admin safety** — for sensitive cases, the admin can blur/hide a
   post's photo/video ("Sensitive media hidden by admin", text stays
   public) or hide a whole post from the public feed. The poster
-  still sees their hidden post in My Posts. The admin never edits
-  your post text or media.
+  still sees their hidden post in My Posts. The admin can fix a
+  post's title/description (for example, remove a phone number);
+  such a post shows **Edited by admin**. The admin never edits
+  your photo or video.
 - **Block** — block a user from their post menu, and their posts and
   comments stop showing on your phone. Unblock any time in
   Profile → Settings → Blocked users.
@@ -85,8 +100,8 @@ the next update will show again.
 - Every new post is reviewed by the admin first. After approval
   it is public and anyone can see your problem, area, photo or video.
   A rejected post is not made public.
-- A verified official account may see and reply to your post, but
-  posting does not guarantee approval, government action or a solution.
+- Posting does not guarantee approval, government action or a
+  solution.
 - Your phone number and home address are never asked and never
   shown. Do not write them in your post or comment.
 - The app does not collect your real name, phone number, email
@@ -96,4 +111,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.13** — admin approval for every new post (waiting posts stay private until approved), unique Dikkat Batao stamp-square buttons and category tiles (own black-and-white identity), public profiles, smooth polished animations, admin safety blur/hide, Photo/Video/Text only posting.
+Current version: **1.14** — Sensitive/Non-sensitive label on posting, save posts + Activity, edit your own post (re-approval), comment likes, share to any app, screenshots blocked, pull to refresh, admin title/description fix with "Edited by admin" label, official sign-in removed (old official replies still show), admin approval for every new post (waiting posts stay private until approved), unique Dikkat Batao stamp-square buttons and category tiles (own black-and-white identity), public profiles, admin safety blur/hide, Photo/Video/Text only posting.

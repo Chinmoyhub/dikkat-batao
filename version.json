@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk",
-  "notes": "Dikkat Batao 1.13: Admin approval for every new post \u2014 your post becomes public only after admin approval. Unique stamp-square buttons, public profiles, official solved replies, support/oppose, comments, #tags and Photo/Video/Text only posting included.",
-  "version": "1.13",
-  "versionCode": 14
+  "notes": "Dikkat Batao 1.14: mark a post Sensitive or Non-sensitive; save posts and find them in Activity; edit your own post (it goes for admin approval again); like comments; share to any app (WhatsApp, Instagram, X, Facebook, Bluetooth); screenshots blocked for safety; pull down to refresh; admin can fix a title/description with an Edited by admin label; official sign-in removed (old official replies still show); admin approval for every new post; stamp-square buttons, public profiles, support/oppose, comments, #tags and Photo/Video/Text only posting included.",
+  "version": "1.14",
+  "versionCode": 15
 }
