@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "notes": "Mic fixed: hears quiet voice better, longer listening, stronger-mic retry. Title no longer cut at top.",
+  "versionCode": 7,
+  "versionName": "1.6",
+  "notes": "Always On wake fixed for Assamese, mic no longer blocked by wake listener, quieter voice detection.",
   "downloadUrl": "https://drive.google.com/file/d/1DTO9w_AYTD1e3lsHiIjbSHVjkbG6fSij/view?usp=drivesdk"
 }
