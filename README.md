@@ -1,6 +1,6 @@
-# Dikkat Batao
+# Zenbox
 
-Dikkat Batao is a black-and-white social-media style public feed where people
+Zenbox is a black-and-white social-media style public feed where people
 in India post their local problems, so everyone can see them — a
 broken road, no water, power cuts, garbage, bus problems, hospital,
 school, drainage, street lights and more. You post as **Anonymous**
@@ -10,7 +10,7 @@ by default, or with an optional guest name and photo if you add them.
 
 ## Download
 
-**[Download Dikkat-Batao.apk](https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk)**
+**[Download Zenbox APK](https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk)**
 (Android)
 
 Download the APK, open it, and allow installing when Android asks.
@@ -111,4 +111,4 @@ the next update will show again.
 
 ## Version
 
-Current version: **1.15** — profile shows only guest name, photo and About (no area), Post/Support/Oppose counts side by side, corner back button stepping back to Home, white-box cross on the profile photo viewer, Sensitive/Non-sensitive label, save posts + Activity, edit your own post (re-approval), comment likes, share to any app, screenshots blocked, pull to refresh, admin approval for every new post, unique stamp-square buttons, public profiles, Photo/Video/Text only posting.
+Current version: **1.16** — new name **Zenbox** with a new purple Z-box logo (same app, installs as an update). Profile shows only guest name, photo and About (no area), Post/Support/Oppose counts side by side, corner back button stepping back to Home, white-box cross on the profile photo viewer, Sensitive/Non-sensitive label, save posts + Activity, edit your own post (re-approval), comment likes, share to any app, screenshots blocked, pull to refresh, admin approval for every new post, unique stamp-square buttons, public profiles, Photo/Video/Text only posting.

@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk",
-  "notes": "Dikkat Batao 1.15: profile shows only guest name, photo and your About (no area); Post, Support and Oppose counts side by side; back button in the corner steps back to Home; white-box cross closes the profile photo. Earlier: Sensitive/Non-sensitive, save + Activity, edit post, comment likes, share sheet, screenshot blocked, pull to refresh, admin approval for every new post.",
-  "version": "1.15",
-  "versionCode": 16
+  "notes": "Zenbox 1.16: new name and new purple Z-box logo \u2014 same app, installs as an update over the old version. Tell your problem. Let everyone see it. Earlier: profile About, Post/Support/Oppose, corner back button, Sensitive/Non-sensitive, save + Activity, edit post, comment likes, share sheet, screenshot blocked, pull to refresh, admin approval for every new post.",
+  "version": "1.16",
+  "versionCode": 17
 }
