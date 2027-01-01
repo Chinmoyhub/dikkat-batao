@@ -1,6 +1,6 @@
 {
-  "apkUrl": "https://github.com/Chinmoyhub/dikkat-batao/releases/latest/download/Dikkat-Batao.apk",
-  "notes": "Zenbox 1.16: new name and new purple Z-box logo \u2014 same app, installs as an update over the old version. Tell your problem. Let everyone see it. Earlier: profile About, Post/Support/Oppose, corner back button, Sensitive/Non-sensitive, save + Activity, edit post, comment likes, share sheet, screenshot blocked, pull to refresh, admin approval for every new post.",
-  "version": "1.16",
-  "versionCode": 17
+  "apkUrl": "https://github.com/Chinmoyhub/zenbox/releases/latest/download/Zenbox.apk",
+  "notes": "Zenbox 1.17: download and update links now use the Zenbox name everywhere. Same app, installs as an update. Tell your problem. Let everyone see it. Earlier: Zenbox name and purple Z-box logo, profile About, Post/Support/Oppose, corner back button, Sensitive/Non-sensitive, save + Activity, edit post, comment likes, share sheet, screenshot blocked, pull to refresh, admin approval for every new post.",
+  "version": "1.17",
+  "versionCode": 18
 }
