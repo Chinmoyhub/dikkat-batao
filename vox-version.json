@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "notes": "Update popup is now live. Always On wake fix with offline TinyASR listening and wake popup.",
+  "versionCode": 5,
+  "versionName": "1.4",
+  "notes": "Settings fixed: language selector visible, button text full, update check improved.",
   "downloadUrl": "https://drive.google.com/file/d/1DTO9w_AYTD1e3lsHiIjbSHVjkbG6fSij/view?usp=drivesdk"
 }
